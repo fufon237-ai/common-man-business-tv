@@ -437,4 +437,276 @@ document.getElementById('business-switch').addEventListener('change',event=>setB
 })();
 </script>
 <div style="text-align:center;padding:20px;font-size:18px;font-weight:700"><a href="mailto:commonmanbusinesstv@gmail.com">commonmanbusinesstv@gmail.com</a></div>
+ <style>
+/* CMBTV V5 — READABILITY IMPROVEMENT */
+
+/* Universal sizing and overflow protection */
+*,
+*::before,
+*::after {
+  box-sizing:border-box;
+}
+
+html,
+body {
+  max-width:100%;
+  overflow-x:hidden;
+}
+
+/* Main headings */
+.public-section-heading h2,
+.public-how h2,
+.public-contact h2,
+.pricing-heading h2,
+.section-head h2,
+.chooser h1 {
+  font-size:24px !important;
+  font-weight:900 !important;
+  line-height:1.3;
+  letter-spacing:-.3px;
+}
+
+/* Dashboard heading */
+.h1 {
+  font-size:24px;
+  font-weight:900;
+}
+
+/* Service titles */
+.public-service-card h3 {
+  font-size:19px !important;
+  font-weight:900 !important;
+  line-height:1.4;
+  margin:8px 0 12px;
+}
+
+/* Service descriptions */
+.public-service-card p {
+  font-size:16px !important;
+  font-weight:650 !important;
+  color:#263b30 !important;
+  line-height:1.7 !important;
+  margin:8px 0 12px;
+}
+
+/* Service bullet points */
+.public-service-card li {
+  font-size:15px !important;
+  font-weight:750 !important;
+  color:#263b30 !important;
+  line-height:1.7 !important;
+  margin-bottom:5px;
+}
+
+/* Service cards */
+.public-service-card {
+  padding:25px;
+  border:1px solid #d5dfd7;
+  border-radius:16px;
+  box-shadow:0 8px 22px rgba(8,43,32,.10);
+  gap:5px;
+}
+
+.public-service-grid {
+  gap:20px;
+}
+
+/* Section spacing */
+.public-services {
+  margin-top:42px;
+}
+
+.public-section-heading {
+  margin-bottom:25px;
+}
+
+.public-how,
+.public-contact {
+  padding:28px;
+  margin-top:38px;
+}
+
+/* Service buttons */
+.public-wa {
+  font-size:17px !important;
+  font-weight:900 !important;
+  padding:16px 20px !important;
+  line-height:1.4;
+  border:2px solid #d8b45d;
+  border-radius:10px;
+  max-width:100%;
+}
+
+/* Pricing cards */
+.plan-card {
+  padding:26px 22px;
+}
+
+.plan-name {
+  font-size:19px;
+  font-weight:900;
+}
+
+.plan-card ul {
+  font-size:15px !important;
+  font-weight:700;
+  line-height:1.7;
+  color:#263b30;
+}
+
+/* Pricing buttons */
+.whatsapp-cta,
+.plan-form-cta {
+  font-size:16px !important;
+  font-weight:900 !important;
+  padding:15px 17px;
+  max-width:100%;
+}
+
+/* Free trial */
+.trial-card {
+  padding:28px;
+}
+
+.trial-card h3 {
+  font-size:24px;
+  font-weight:900;
+}
+
+.trial-card p,
+.trial-card li {
+  font-size:15px;
+  line-height:1.7;
+}
+
+.trial-terms {
+  font-size:15px;
+}
+
+/* Contact details */
+.public-contact p {
+  font-size:16px !important;
+  font-weight:750 !important;
+  line-height:1.8;
+}
+
+/* Dashboard cards */
+.stat,
+.panel,
+.module {
+  padding:21px;
+}
+
+.module b {
+  font-size:15px;
+  font-weight:850;
+}
+
+.module small,
+.stat small {
+  font-size:13px;
+  color:#263b30;
+}
+
+/* Stronger small headings */
+.public-eyebrow,
+.eyebrow {
+  font-weight:900;
+}
+
+.public-note {
+  color:#263b30;
+  line-height:1.7;
+}
+
+/* Mobile readability */
+@media(max-width:700px) {
+
+  .public-section-heading h2,
+  .public-how h2,
+  .public-contact h2,
+  .pricing-heading h2,
+  .section-head h2,
+  .chooser h1 {
+    font-size:22px !important;
+  }
+
+  .public-service-card {
+    padding:20px 17px;
+    width:100%;
+    min-width:0;
+  }
+
+  .public-service-card h3 {
+    font-size:18px !important;
+  }
+
+  .public-service-card p {
+    font-size:16px !important;
+  }
+
+  .public-service-card li {
+    font-size:15px !important;
+  }
+
+  .public-wa {
+    font-size:16px !important;
+    padding:15px 12px !important;
+    width:100%;
+  }
+
+  .plan-card {
+    padding:22px 17px;
+  }
+
+  .plan-card ul {
+    font-size:15px !important;
+  }
+
+  .whatsapp-cta,
+  .plan-form-cta {
+    font-size:16px !important;
+  }
+
+  .trial-card {
+    padding:22px 17px;
+  }
+
+  .public-how,
+  .public-contact {
+    padding:20px 15px;
+  }
+
+  .public-contact p {
+    font-size:16px !important;
+  }
+
+  .public-service-grid,
+  .plan-grid,
+  .pricing-wrap,
+  .public-services {
+    width:100%;
+    max-width:100%;
+    min-width:0;
+  }
+
+  .public-service-card,
+  .plan-card,
+  .chooser-card {
+    max-width:100%;
+    min-width:0;
+  }
+}
+
+@media(max-width:360px) {
+  .public-service-card {
+    padding:15px 12px;
+  }
+
+  .public-wa {
+    width:100%;
+    padding:14px 10px !important;
+  }
+}
+</style>
 </body></html>
