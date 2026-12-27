@@ -235,7 +235,6 @@ img,video,iframe{max-width:100%}
           <div><b>2</b><h3>Tell us what you need</h3><p>Website, Logo, JINJA, or ID guidance.</p></div>
           <div><b>3</b><h3>We send price, you pay, we start</h3><p>Simple and transparent.</p></div>
         </div>
-        <a class="public-wa" href="https://wa.me/237680569560?text=Hello%20CMBTV%2C%20I%20want%20to%20start.%20Please%20guide%20me%20to%20create%20my%20business%20demo.">Start Now</a>
       </section>
       <section class="public-contact" id="contact-us" aria-labelledby="contact-title">
         <h2 id="contact-title">CONTACT US</h2>
@@ -305,7 +304,8 @@ img,video,iframe{max-width:100%}
 <div class="side-foot">V5 • Multi-Business AI Agent Platform<br>Demo interface — not connected to live services</div></aside>
 <main class="main"><header class="top"><div class="crumb">Workspace / <b id="crumb">Overview</b></div><div class="topright"><span class="pill">DEMO MODE</span><div class="avatar">CM</div></div></header>
 <div class="content">
-<section class="page active" id="overview"><div class="welcome"><div><div class="eyebrow">Business overview</div><h1 class="h1">Welcome to your dashboard</h1><p class="sub" id="business-label">Select a business demo</p><p class="sub">Manage your business conversations and operations in one place.</p></div><select class="select" id="business-switch" aria-label="Change demo business"><option value="salon">Beauty Salon Demo</option><option value="restaurant">Restaurant Demo</option><option value="boutique">Boutique Demo</option><option value="pharmacy">Pharmacy Demo</option><option value="gym">Gym / Fitness Demo</option><option value="hotel">Hotel Demo</option><option value="school">School Demo</option><option value="supermarket">Supermarket Demo</option><option value="other">Other Business Demo</option></select></div>
+<section class="page active" id="overview"><div class="welcome"><div><div class="eyebrow">Business overview</div><h1 class="h1">Welcome to your dashboard</h1>
+<a class="public-wa" id="demo-start-now" href="https://wa.me/237680569560?text=Hello%20CMBTV%2C%20I%20saw%20the%20Beauty%20Salon%20demo.%20I%20want%20this%20for%20my%20business.">Start Now</a><p class="sub" id="business-label">Select a business demo</p><p class="sub">Manage your business conversations and operations in one place.</p></div><select class="select" id="business-switch" aria-label="Change demo business"><option value="salon">Beauty Salon Demo</option><option value="restaurant">Restaurant Demo</option><option value="boutique">Boutique Demo</option><option value="pharmacy">Pharmacy Demo</option><option value="gym">Gym / Fitness Demo</option><option value="hotel">Hotel Demo</option><option value="school">School Demo</option><option value="supermarket">Supermarket Demo</option><option value="other">Other Business Demo</option></select></div>
 <div class="notice"><b>Prototype notice:</b> This is a front-end demonstration. Figures below are sample placeholders; no customer, payment or booking data is connected.</div>
 <div class="stats"><div class="stat"><div class="stat-top">Customer enquiries <span class="stat-icon">✉</span></div><strong>—</strong><small>Connect WhatsApp to view activity</small></div><div class="stat"><div class="stat-top">Orders received <span class="stat-icon">▣</span></div><strong>—</strong><small>Live order data not connected</small></div><div class="stat"><div class="stat-top">Bookings <span class="stat-icon">▦</span></div><strong>—</strong><small>Booking module not connected</small></div><div class="stat"><div class="stat-top">Payment records <span class="stat-icon">₣</span></div><strong>—</strong><small>Payment provider not connected</small></div></div>
 <div class="section-head"><h2>Business modules</h2><span>Select a module to preview it</span></div><div class="modules">
@@ -358,8 +358,25 @@ function show(id){
 document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.page)));
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',()=>show(b.dataset.open)));
 
+function updateDemoWhatsAppLink(type){
+  const businessNames={
+    salon:'Beauty Salon',
+    restaurant:'Restaurant',
+    boutique:'Boutique/Shop',
+    pharmacy:'Pharmacy',
+    gym:'Gym/Fitness',
+    hotel:'Hotel',
+    school:'School',
+    supermarket:'Supermarket',
+    other:'Other'
+  };
+  const businessName=businessNames[type]||businessNames.other;
+  const message='Hello CMBTV, I saw the '+businessName+' demo. I want this for my business.';
+  document.getElementById('demo-start-now').href='https://wa.me/237680569560?text='+encodeURIComponent(message);
+}
 function setBusiness(type){
   const business=businessTypes[type]||businessTypes.other;
+  updateDemoWhatsAppLink(type);
   document.getElementById('business-chooser').classList.add('hidden');
   document.getElementById('dashboard-shell').classList.remove('hidden');
   document.getElementById('business-switch').value=type;
