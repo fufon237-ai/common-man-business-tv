@@ -208,7 +208,7 @@ img,video,iframe{max-width:100%}
           <article class="public-service-card">
             <h3>5. BUSINESS CONSULTANCY</h3>
             <p>Advice and guidance to start, grow and manage your business. Message us for price.</p>
-            <a class="public-wa" href="https://wa.me/237680569560">WhatsApp Us</a>
+<a class="public-wa" href="https://wa.me/237680569560?text=Hello%20Common%20Man%20Business%20TV%2C%20I%20need%20Business%20Consultancy.%20Please%20guide%20me%20on%20starting%2C%20growing%20and%20managing%20my%20business.">WhatsApp Us</a>
           </article>
         </div>
       </section>
@@ -234,7 +234,7 @@ img,video,iframe{max-width:100%}
           <div><b>2</b><h3>Tell us what you need</h3><p>Website, Logo, JINJA, or ID guidance.</p></div>
           <div><b>3</b><h3>We send price, you pay, we start</h3><p>Simple and transparent.</p></div>
         </div>
-        <a class="public-wa" href="https://wa.me/237680569560">Start Now</a>
+        <a class="public-wa" href="https://wa.me/237680569560?text=Hello%20CMBTV%2C%20I%20want%20to%20start.%20Please%20guide%20me%20to%20create%20my%20business%20demo.">Start Now</a>
       </section>
       <section class="public-contact" id="contact-us" aria-labelledby="contact-title">
         <h2 id="contact-title">CONTACT US</h2>
@@ -708,5 +708,63 @@ body {
     padding:14px 10px !important;
   }
 }
+  /* CMBTV BUSINESS CATEGORY GRID FIX */
+.business-options {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:8px;
+  width:100%;
+}
+
+.business-choice {
+  box-sizing:border-box;
+  min-width:0;
+  min-height:64px;
+  padding:12px 6px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background:#f5f7f4;
+  color:#082b20;
+  border:1.5px solid #b8c9c0;
+  border-radius:10px;
+  font-size:15px;
+  font-weight:800;
+  line-height:1.3;
+  cursor:pointer;
+}
+
+.business-choice:hover,
+.business-choice:focus-visible {
+  background:#eaf2ec;
+  border-color:#d8b45d;
+  outline:none;
+}
+
+.business-choice:active {
+  background:#082b20;
+  color:#f1d88f;
+  border-color:#d8b45d;
+}
+
+@media(max-width:700px) {
+  .business-options {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    gap:7px;
+  }
+
+  .business-choice {
+    min-height:64px;
+    padding:12px 6px;
+    font-size:14px;
+  }
+}
+
+@media(max-width:360px) {
+  .business-options {
+    grid-template-columns:repeat(3,minmax(0,1fr));
+  }
+  }
 </style>
 </body></html>
