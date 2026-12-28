@@ -448,7 +448,8 @@ document.getElementById('business-switch').addEventListener('change',event=>setB
     if(selected==='TRIAL')message+='Billing: 7 DAYS FREE\nSetup Fee: $0\nPrice: FREE\n';
     else{var d=plans[selected];message+='Billing: '+billing.toUpperCase()+'\nOne-time Setup Fee: $'+d.setup+'\n';if(billing==='yearly')message+='Annual Subscription: $'+d.yearly+'\nFirst-Year Total: $'+(d.setup+d.yearly)+'\n';else message+='Monthly Subscription: $'+d.monthly+'\nFirst Payment: $'+(d.setup+d.monthly)+'\n';}
     message+='\nPlease guide me on the next steps. Thank you!';
-    window.location.href='https://wa.me/237680569560?text='+encodeURIComponent(message);
+   navigator.sendBeacon('https://script.google.com/macros/s/AKfycbwoiFXnFj_TQmeou7aJIfLM5-iRpzJvYfYMN1GPSu3z_BVFe9-dF5BqK8w1PXchU-4yrg/exec',new URLSearchParams({name:name,countryCode:'+237',phone:String(phone).replace(/\D/g,'').replace(/^237/,''),service:selected,aiPackage:business+' | Billing: '+billing+' | '+message}));
+   window.location.href='https://wa.me/237680569560?text='+encodeURIComponent(message);
     return false;
   };
   cmbtvSetBilling('monthly');
