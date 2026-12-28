@@ -73,9 +73,14 @@ html,body{max-width:100%;overflow-x:hidden}
 .public-how h2,.public-contact h2{margin:0 0 15px;color:var(--green)}
 .public-how-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:16px}
 .public-how-grid>div{min-width:0;padding:12px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.public-how-grid>div:nth-child(4){grid-column:1 / -1}
 .public-how-grid b{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--gold2);color:#493b16}
 .public-how-grid h3{font-size:14px;margin:8px 0 5px;color:var(--green)}
 .public-how-grid p{font-size:12px;color:var(--muted);margin:0}
+.full-key-business-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:12px 0;text-align:left}
+.full-key-business-grid>div{min-width:0;padding:13px;background:#fff;border:1px solid var(--line);border-radius:10px}
+.full-key-business-grid h4{margin:0 0 6px;color:var(--green);font-size:14px}
+.full-key-business-grid p{margin:0;color:var(--muted);font-size:12px;line-height:1.5}
 .public-contact{margin:24px auto 8px;padding:22px;border-radius:16px;background:#082b20;color:#fff;text-align:center;overflow-wrap:anywhere}
 .public-contact h2{color:#fff}
 .public-contact p{margin:8px 0;color:#e5eee8;font-size:14px}
@@ -101,6 +106,7 @@ html,body{max-width:100%;overflow-x:hidden}
 .cmbtv-confirm{background:#25D366;color:#fff}
 .cmbtv-cancel{margin-top:10px;background:#444;color:#fff}
 @media(max-width:700px){
+ .full-key-business-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
  .chooser{padding:12px}
  .chooser-card{padding:18px 14px;border-radius:15px}
  .chooser-brand{gap:10px;margin-bottom:20px}
@@ -119,7 +125,7 @@ html,body{max-width:100%;overflow-x:hidden}
  .trial-actions>*{width:100%;box-sizing:border-box}
  .public-contact{padding:18px 14px}
 }
-@media(max-width:360px){.chooser{padding:8px}.chooser-card{padding:14px 10px}.chooser-brand img{width:72px;height:72px;flex-basis:72px}.public-service-card{padding:12px}.public-wa{width:100%;box-sizing:border-box}}
+@media(max-width:360px){.full-key-business-grid{grid-template-columns:minmax(0,1fr)}.chooser{padding:8px}.chooser-card{padding:14px 10px}.chooser-brand img{width:72px;height:72px;flex-basis:72px}.public-service-card{padding:12px}.public-wa{width:100%;box-sizing:border-box}}
 
 
 /* Final mobile safety: keep every public service, plan and dashboard panel inside the screen. */
@@ -236,13 +242,6 @@ img,video,iframe{max-width:100%}
           <div><b>3</b><h3>We send price, you pay, we start</h3><p>Simple and transparent.</p></div>
         </div>
       </section>
-      <section class="public-contact" id="contact-us" aria-labelledby="contact-title">
-        <h2 id="contact-title">CONTACT US</h2>
-        <p>WhatsApp: <a href="https://wa.me/237680569560">+237 680 569 560</a></p>
-        <p>Email: <a href="mailto:commonmanbusinesstv@gmail.com">commonmanbusinesstv@gmail.com</a></p>
-        <p>Facebook: <a href="https://www.facebook.com/share/19s2GYCqim/">Common Man Business TV</a></p>
-        <a class="public-wa" href="https://wa.me/237680569560">Chat On WhatsApp Now</a>
-      </section>
 
     <section class="pricing-wrap" id="pricing-plans" aria-labelledby="pricing-title">
       <div class="pricing-heading">
@@ -294,6 +293,46 @@ img,video,iframe{max-width:100%}
       </div>
       <p class="pricing-note">All prices are shown in USD. Setup fees are one-time; monthly subscriptions are recurring.</p>
     </section>
+      <section class="public-how" aria-labelledby="full-key-title">
+        <h2 id="full-key-title">THE FULL KEY: SIMPLE AI TOOLS FOR YOUR BUSINESS</h2>
+        <div class="public-how-grid">
+          <div>
+            <h3>1. AI CHATBOT</h3>
+            <p>Your AI chatbot helps answer customer questions on WhatsApp, even when you are busy or away. It can answer common questions, share information and help customers place orders.</p>
+          </div>
+          <div>
+            <h3>2. AI AUTOMATION</h3>
+            <p>Let simple business tasks happen automatically. This can include automatic replies, sharing price lists and following up with customers, helping you save time.</p>
+          </div>
+          <div>
+            <h3>3. ONLINE WHATSAPP SHOP</h3>
+            <p>Give customers an easier way to see what you sell and contact you on WhatsApp. They can browse your products, ask questions and send their orders directly to you.</p>
+          </div>
+          <div>
+            <h3>4. HOW THE 9 BUSINESSES WORK</h3>
+            <p>Choose your business type and open its customised demo dashboard. Each business type has a workspace designed around its needs:</p>
+            <div class="full-key-business-grid">
+              <div><h4>Beauty Salon</h4><p>Manage customer enquiries, appointments and salon services.</p></div>
+              <div><h4>Restaurant</h4><p>Show your menu, receive orders and manage reservations.</p></div>
+              <div><h4>Boutique / Shop</h4><p>Display products and prices, and receive customer orders.</p></div>
+              <div><h4>Pharmacy</h4><p>Share product information and handle customer enquiries and orders.</p></div>
+              <div><h4>Gym / Fitness</h4><p>Manage memberships, answer enquiries and organise bookings.</p></div>
+              <div><h4>Hotel</h4><p>Present rooms, handle reservations and respond to guest enquiries.</p></div>
+              <div><h4>School</h4><p>Share school information and handle student enquiries and admissions.</p></div>
+              <div><h4>Supermarket</h4><p>Display a product catalogue and manage orders and delivery.</p></div>
+              <div><h4>Other</h4><p>Use a flexible workspace that can be adapted to your business.</p></div>
+            </div>
+            <p>The dashboard currently demonstrates these features. Connecting a business to live services is a separate step.</p>
+          </div>
+        </div>
+      </section>
+      <section class="public-contact" id="contact-us" aria-labelledby="contact-title">
+        <h2 id="contact-title">CONTACT US</h2>
+        <p>WhatsApp: <a href="https://wa.me/237680569560">+237 680 569 560</a></p>
+        <p>Email: <a href="mailto:commonmanbusinesstv@gmail.com">commonmanbusinesstv@gmail.com</a></p>
+        <p>Facebook: <a href="https://www.facebook.com/share/19s2GYCqim/">Common Man Business TV</a></p>
+        <a class="public-wa" href="https://wa.me/237680569560">Chat On WhatsApp Now</a>
+      </section>
     <div class="chooser-foot">A flexible demo workspace for businesses of every kind.</div>
   </div>
 </div>
